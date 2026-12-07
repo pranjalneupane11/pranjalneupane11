@@ -1,0 +1,88 @@
+{
+  "login": "pranjalneupane11",
+  "name": "Pranjal Neupane",
+  "tagline": "Computer Science Honors Student @ YSU · Software Engineering",
+  "subline": "Full-Stack & Data Engineering",
+  "chips": [
+    "Java",
+    "Python",
+    "SQL",
+    "TypeScript"
+  ],
+  "wordmark": "PRANJAL",
+  "highlights": [
+    {
+      "title": "Java",
+      "text": "OOP, data structures, CLIs",
+      "color": "#7ee0c3"
+    },
+    {
+      "title": "Python + SQL",
+      "text": "Data engineering track",
+      "color": "#6fc6f0"
+    },
+    {
+      "title": "TypeScript",
+      "text": "Full-stack web builds",
+      "color": "#8a9cf5"
+    }
+  ],
+  "fallback": {
+    "public_repos": 12,
+    "total_contributions": 261,
+    "languages": [
+      [
+        "Java",
+        48
+      ],
+      [
+        "TypeScript",
+        20
+      ],
+      [
+        "CSS",
+        12
+      ],
+      [
+        "HTML",
+        11
+      ],
+      [
+        "JavaScript",
+        7
+      ]
+    ],
+    "pinned": [
+      {
+        "name": "campus-fix-ai",
+        "language": "Java",
+        "description": ""
+      },
+      {
+        "name": "communitypulse-ai",
+        "language": "Java",
+        "description": ""
+      },
+      {
+        "name": "occha-walkthrough",
+        "language": "HTML",
+        "description": ""
+      },
+      {
+        "name": "Emergency-Response-System",
+        "language": "C++",
+        "description": "A simple CLI emergency dispatcher that prioritizes alerts by severity and alert type. Demonstrates OOP + `priority_queue` and modular C++ design."
+      },
+      {
+        "name": "AI-Study-Planner",
+        "language": "Java",
+        "description": "A simple CLI study planner that stores tasks and generates a weekly plan using due date + priority. Uses OOP, ArrayList, HashMap, sorting, and basic scheduling."
+      },
+      {
+        "name": "officeque-assignment4",
+        "language": "Java",
+        "description": ""
+      }
+    ]
+  }
+}
