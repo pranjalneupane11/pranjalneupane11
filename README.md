@@ -39,9 +39,9 @@
 <b>FOCUS</b> · Java · Python · SQL
 </p>
 <p>
-<b><!--repos-->12<!--/repos--></b> public repos<br>
-<b><!--contribs-->261<!--/contribs--></b> contributions this year<br>
-<b><!--langs-->5<!--/langs--></b> languages in rotation
+<b><!--repos-->13<!--/repos--></b> public repos<br>
+<b><!--contribs-->52<!--/contribs--></b> contributions this year<br>
+<b><!--langs-->7<!--/langs--></b> languages in rotation
 </p>
 </td>
 </tr>
@@ -65,7 +65,7 @@
   <img src="./assets/languages.svg" width="100%" alt="Language stack across public repositories" />
 </p>
 
-<p align="center"><sub><!--stack-->Java · TypeScript · CSS · HTML · JavaScript<!--/stack--> — tools chosen for the work, not the trend</sub></p>
+<p align="center"><sub><!--stack-->Java · HTML · CSS · Python · C++ · JavaScript · TypeScript · Makefile<!--/stack--> — tools chosen for the work, not the trend</sub></p>
 
 <p align="center">──────── ◇ ────────</p>
 
@@ -88,7 +88,7 @@
 </tr>
 </table>
 
-<p align="center"><sub><!--repos-->12<!--/repos--> public projects · <!--contribs-->261<!--/contribs--> contributions in the last year · top language: <!--top-->Java<!--/top--></sub></p>
+<p align="center"><sub><!--repos-->13<!--/repos--> public projects · <!--contribs-->52<!--/contribs--> contributions in the last year · top language: <!--top-->Java<!--/top--></sub></p>
 
 <p align="center">──────── ◇ ────────</p>
 

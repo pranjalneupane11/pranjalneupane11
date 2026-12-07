@@ -33,8 +33,8 @@
 <text x="64" y="180" class="mono" font-size="12" fill="#5f8f86" fill-opacity="1">Public repository</text>
 <rect x="64" y="214" width="50" height="20" rx="10" fill="#d9a441" fill-opacity=".14" stroke="#d9a441" stroke-opacity=".6"/>
 <text x="89.0" y="228" text-anchor="middle" class="mono" font-size="11" fill="#d9a441">Java</text>
-<text x="126" y="228" class="mono" font-size="11" fill="#9fcfc2"><tspan fill="#f0b74a">★</tspan> 0</text>
-
+<text x="126" y="228" class="mono" font-size="11" fill="#9fcfc2"><tspan fill="#f0b74a">★</tspan> 0 · updated 1mo ago</text>
+<circle cx="358" cy="198" r="26" fill="none" stroke="#2b3b3d" stroke-width="8"/><circle cx="358" cy="198" r="26" fill="none" stroke="#d9a441" stroke-width="8" stroke-dasharray="77.44 85.92" stroke-dashoffset="0.00" transform="rotate(-90 358 198)"/><circle cx="358" cy="198" r="26" fill="none" stroke="#f0dc6a" stroke-width="8" stroke-dasharray="70.54 92.82" stroke-dashoffset="-77.44" transform="rotate(-90 358 198)"/><circle cx="358" cy="198" r="26" fill="none" stroke="#9b6fd6" stroke-width="8" stroke-dasharray="14.72 148.64" stroke-dashoffset="-147.98" transform="rotate(-90 358 198)"/><circle cx="358" cy="198" r="26" fill="none" stroke="#e8693f" stroke-width="8" stroke-dasharray="0.66 162.70" stroke-dashoffset="-162.70" transform="rotate(-90 358 198)"/><text x="358" y="202" text-anchor="middle" class="mono" font-size="11" font-weight="700" fill="#eafff8">47%</text>
 </g><g>
 <rect x="428" y="100" width="366" height="160" rx="14" fill="#152525" fill-opacity=".92" stroke="#6cc9b1" stroke-opacity=".45"/>
 <path d="M428 130 H794" stroke="#6cc9b1" stroke-opacity=".3"/>
@@ -44,8 +44,8 @@
 <text x="446" y="180" class="mono" font-size="12" fill="#5f8f86" fill-opacity="1">Public repository</text>
 <rect x="446" y="214" width="50" height="20" rx="10" fill="#d9a441" fill-opacity=".14" stroke="#d9a441" stroke-opacity=".6"/>
 <text x="471.0" y="228" text-anchor="middle" class="mono" font-size="11" fill="#d9a441">Java</text>
-<text x="508" y="228" class="mono" font-size="11" fill="#9fcfc2"><tspan fill="#f0b74a">★</tspan> 0</text>
-
+<text x="508" y="228" class="mono" font-size="11" fill="#9fcfc2"><tspan fill="#f0b74a">★</tspan> 0 · updated 1mo ago</text>
+<circle cx="740" cy="198" r="26" fill="none" stroke="#2b3b3d" stroke-width="8"/><circle cx="740" cy="198" r="26" fill="none" stroke="#d9a441" stroke-width="8" stroke-dasharray="77.98 85.39" stroke-dashoffset="0.00" transform="rotate(-90 740 198)"/><circle cx="740" cy="198" r="26" fill="none" stroke="#f0dc6a" stroke-width="8" stroke-dasharray="64.55 98.81" stroke-dashoffset="-77.98" transform="rotate(-90 740 198)"/><circle cx="740" cy="198" r="26" fill="none" stroke="#9b6fd6" stroke-width="8" stroke-dasharray="20.00 143.36" stroke-dashoffset="-142.53" transform="rotate(-90 740 198)"/><circle cx="740" cy="198" r="26" fill="none" stroke="#e8693f" stroke-width="8" stroke-dasharray="0.83 162.53" stroke-dashoffset="-162.53" transform="rotate(-90 740 198)"/><text x="740" y="202" text-anchor="middle" class="mono" font-size="11" font-weight="700" fill="#eafff8">48%</text>
 </g><g>
 <rect x="46" y="276" width="366" height="160" rx="14" fill="#152525" fill-opacity=".92" stroke="#6cc9b1" stroke-opacity=".45"/>
 <path d="M46 306 H412" stroke="#6cc9b1" stroke-opacity=".3"/>
@@ -55,30 +55,30 @@
 <text x="64" y="356" class="mono" font-size="12" fill="#5f8f86" fill-opacity="1">Public repository</text>
 <rect x="64" y="390" width="50" height="20" rx="10" fill="#e8693f" fill-opacity=".14" stroke="#e8693f" stroke-opacity=".6"/>
 <text x="89.0" y="404" text-anchor="middle" class="mono" font-size="11" fill="#e8693f">HTML</text>
-<text x="126" y="404" class="mono" font-size="11" fill="#9fcfc2"><tspan fill="#f0b74a">★</tspan> 0</text>
-
+<text x="126" y="404" class="mono" font-size="11" fill="#9fcfc2"><tspan fill="#f0b74a">★</tspan> 0 · updated 2mo ago</text>
+<circle cx="358" cy="374" r="26" fill="none" stroke="#2b3b3d" stroke-width="8"/><circle cx="358" cy="374" r="26" fill="none" stroke="#e8693f" stroke-width="8" stroke-dasharray="163.36 0.00" stroke-dashoffset="0.00" transform="rotate(-90 358 374)"/><text x="358" y="378" text-anchor="middle" class="mono" font-size="11" font-weight="700" fill="#eafff8">100%</text>
 </g><g>
 <rect x="428" y="276" width="366" height="160" rx="14" fill="#152525" fill-opacity=".92" stroke="#6cc9b1" stroke-opacity=".45"/>
 <path d="M428 306 H794" stroke="#6cc9b1" stroke-opacity=".3"/>
 <text x="444" y="296" class="mono" font-size="11" fill="#7ee0c3" fill-opacity=".85">• pranjalneupane11/Emergency-Response-System</text>
 <circle cx="776" cy="291" r="4.5" fill="#7ee0c3" fill-opacity=".6"/>
 <text x="446" y="334" class="mono" font-size="17" font-weight="700" fill="#eafff8">Emergency-Response-System<tspan class="cur" fill="#7ee0c3"> _</tspan></text>
-<text x="446" y="356" class="mono" font-size="12" fill="#9fcfc2" fill-opacity=".9">A simple CLI emergency dispatcher that</text><text x="446" y="373" class="mono" font-size="12" fill="#9fcfc2" fill-opacity=".9">prioritizes alerts by severity and alert…</text>
+<text x="446" y="356" class="mono" font-size="12" fill="#9fcfc2" fill-opacity=".9">A simple CLI emergency dispatcher</text><text x="446" y="373" class="mono" font-size="12" fill="#9fcfc2" fill-opacity=".9">that prioritizes alerts by…</text>
 <rect x="446" y="390" width="48" height="20" rx="10" fill="#f06a92" fill-opacity=".14" stroke="#f06a92" stroke-opacity=".6"/>
 <text x="470.0" y="404" text-anchor="middle" class="mono" font-size="11" fill="#f06a92">C++</text>
-<text x="506" y="404" class="mono" font-size="11" fill="#9fcfc2"><tspan fill="#f0b74a">★</tspan> 0</text>
-
+<text x="506" y="404" class="mono" font-size="11" fill="#9fcfc2"><tspan fill="#f0b74a">★</tspan> 0 · updated 9mo ago</text>
+<circle cx="740" cy="374" r="26" fill="none" stroke="#2b3b3d" stroke-width="8"/><circle cx="740" cy="374" r="26" fill="none" stroke="#f06a92" stroke-width="8" stroke-dasharray="157.69 5.68" stroke-dashoffset="0.00" transform="rotate(-90 740 374)"/><circle cx="740" cy="374" r="26" fill="none" stroke="#427819" stroke-width="8" stroke-dasharray="5.68 157.69" stroke-dashoffset="-157.69" transform="rotate(-90 740 374)"/><text x="740" y="378" text-anchor="middle" class="mono" font-size="11" font-weight="700" fill="#eafff8">97%</text>
 </g><g>
 <rect x="46" y="452" width="366" height="160" rx="14" fill="#152525" fill-opacity=".92" stroke="#6cc9b1" stroke-opacity=".45"/>
 <path d="M46 482 H412" stroke="#6cc9b1" stroke-opacity=".3"/>
 <text x="62" y="472" class="mono" font-size="11" fill="#7ee0c3" fill-opacity=".85">• pranjalneupane11/AI-Study-Planner</text>
 <circle cx="394" cy="467" r="4.5" fill="#7ee0c3" fill-opacity=".6"/>
 <text x="64" y="510" class="mono" font-size="17" font-weight="700" fill="#eafff8">AI-Study-Planner<tspan class="cur" fill="#7ee0c3"> _</tspan></text>
-<text x="64" y="532" class="mono" font-size="12" fill="#9fcfc2" fill-opacity=".9">A simple CLI study planner that stores</text><text x="64" y="549" class="mono" font-size="12" fill="#9fcfc2" fill-opacity=".9">tasks and generates a weekly plan using…</text>
+<text x="64" y="532" class="mono" font-size="12" fill="#9fcfc2" fill-opacity=".9">A simple CLI study planner that</text><text x="64" y="549" class="mono" font-size="12" fill="#9fcfc2" fill-opacity=".9">stores tasks and generates a…</text>
 <rect x="64" y="566" width="50" height="20" rx="10" fill="#d9a441" fill-opacity=".14" stroke="#d9a441" stroke-opacity=".6"/>
 <text x="89.0" y="580" text-anchor="middle" class="mono" font-size="11" fill="#d9a441">Java</text>
-<text x="126" y="580" class="mono" font-size="11" fill="#9fcfc2"><tspan fill="#f0b74a">★</tspan> 0</text>
-
+<text x="126" y="580" class="mono" font-size="11" fill="#9fcfc2"><tspan fill="#f0b74a">★</tspan> 0 · updated 10mo ago</text>
+<circle cx="358" cy="550" r="26" fill="none" stroke="#2b3b3d" stroke-width="8"/><circle cx="358" cy="550" r="26" fill="none" stroke="#d9a441" stroke-width="8" stroke-dasharray="163.36 0.00" stroke-dashoffset="0.00" transform="rotate(-90 358 550)"/><text x="358" y="554" text-anchor="middle" class="mono" font-size="11" font-weight="700" fill="#eafff8">100%</text>
 </g><g>
 <rect x="428" y="452" width="366" height="160" rx="14" fill="#152525" fill-opacity=".92" stroke="#6cc9b1" stroke-opacity=".45"/>
 <path d="M428 482 H794" stroke="#6cc9b1" stroke-opacity=".3"/>
@@ -88,7 +88,7 @@
 <text x="446" y="532" class="mono" font-size="12" fill="#5f8f86" fill-opacity="1">Public repository</text>
 <rect x="446" y="566" width="50" height="20" rx="10" fill="#d9a441" fill-opacity=".14" stroke="#d9a441" stroke-opacity=".6"/>
 <text x="471.0" y="580" text-anchor="middle" class="mono" font-size="11" fill="#d9a441">Java</text>
-<text x="508" y="580" class="mono" font-size="11" fill="#9fcfc2"><tspan fill="#f0b74a">★</tspan> 0</text>
-
+<text x="508" y="580" class="mono" font-size="11" fill="#9fcfc2"><tspan fill="#f0b74a">★</tspan> 0 · updated 20d ago</text>
+<circle cx="740" cy="550" r="26" fill="none" stroke="#2b3b3d" stroke-width="8"/><circle cx="740" cy="550" r="26" fill="none" stroke="#d9a441" stroke-width="8" stroke-dasharray="163.36 0.00" stroke-dashoffset="0.00" transform="rotate(-90 740 550)"/><text x="740" y="554" text-anchor="middle" class="mono" font-size="11" font-weight="700" fill="#eafff8">100%</text>
 </g>
 </svg>
