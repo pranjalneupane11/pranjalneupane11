@@ -30,28 +30,28 @@
 <rect x="364" y="120" width="164.5" height="10" rx="5" fill="#d9a441"/>
 <rect x="364" y="120" width="164.5" height="4" rx="2" fill="#fff" fill-opacity=".18"/><circle cx="58" cy="163" r="6" fill="#e8693f"/>
 <text x="76" y="168" font-size="15" font-weight="700" fill="#eafff8">HTML</text>
-<text x="330" y="168" text-anchor="end" font-size="14" font-weight="800" fill="#e8693f">18%</text>
+<text x="330" y="168" text-anchor="end" font-size="14" font-weight="800" fill="#e8693f">17%</text>
 <rect x="364" y="158" width="400" height="10" rx="5" fill="#2b3b3d"/>
-<rect x="364" y="158" width="73.9" height="10" rx="5" fill="#e8693f"/>
-<rect x="364" y="158" width="73.9" height="4" rx="2" fill="#fff" fill-opacity=".18"/><circle cx="58" cy="201" r="6" fill="#9b6fd6"/>
+<rect x="364" y="158" width="67.3" height="10" rx="5" fill="#e8693f"/>
+<rect x="364" y="158" width="67.3" height="4" rx="2" fill="#fff" fill-opacity=".18"/><circle cx="58" cy="201" r="6" fill="#9b6fd6"/>
 <text x="76" y="206" font-size="15" font-weight="700" fill="#eafff8">CSS</text>
-<text x="330" y="206" text-anchor="end" font-size="14" font-weight="800" fill="#9b6fd6">11%</text>
+<text x="330" y="206" text-anchor="end" font-size="14" font-weight="800" fill="#9b6fd6">12%</text>
 <rect x="364" y="196" width="400" height="10" rx="5" fill="#2b3b3d"/>
-<rect x="364" y="196" width="45.5" height="10" rx="5" fill="#9b6fd6"/>
-<rect x="364" y="196" width="45.5" height="4" rx="2" fill="#fff" fill-opacity=".18"/><circle cx="58" cy="239" r="6" fill="#5d9be0"/>
-<text x="76" y="244" font-size="15" font-weight="700" fill="#eafff8">Python</text>
-<text x="330" y="244" text-anchor="end" font-size="14" font-weight="800" fill="#5d9be0">9%</text>
+<rect x="364" y="196" width="46.2" height="10" rx="5" fill="#9b6fd6"/>
+<rect x="364" y="196" width="46.2" height="4" rx="2" fill="#fff" fill-opacity=".18"/><circle cx="58" cy="239" r="6" fill="#f0dc6a"/>
+<text x="76" y="244" font-size="15" font-weight="700" fill="#eafff8">JavaScript</text>
+<text x="330" y="244" text-anchor="end" font-size="14" font-weight="800" fill="#f0dc6a">9%</text>
 <rect x="364" y="234" width="400" height="10" rx="5" fill="#2b3b3d"/>
-<rect x="364" y="234" width="36.4" height="10" rx="5" fill="#5d9be0"/>
-<rect x="364" y="234" width="36.4" height="4" rx="2" fill="#fff" fill-opacity=".18"/><circle cx="58" cy="277" r="6" fill="#f06a92"/>
-<text x="76" y="282" font-size="15" font-weight="700" fill="#eafff8">C++</text>
-<text x="330" y="282" text-anchor="end" font-size="14" font-weight="800" fill="#f06a92">9%</text>
+<rect x="364" y="234" width="36.8" height="10" rx="5" fill="#f0dc6a"/>
+<rect x="364" y="234" width="36.8" height="4" rx="2" fill="#fff" fill-opacity=".18"/><circle cx="58" cy="277" r="6" fill="#5d9be0"/>
+<text x="76" y="282" font-size="15" font-weight="700" fill="#eafff8">Python</text>
+<text x="330" y="282" text-anchor="end" font-size="14" font-weight="800" fill="#5d9be0">9%</text>
 <rect x="364" y="272" width="400" height="10" rx="5" fill="#2b3b3d"/>
-<rect x="364" y="272" width="35.1" height="10" rx="5" fill="#f06a92"/>
-<rect x="364" y="272" width="35.1" height="4" rx="2" fill="#fff" fill-opacity=".18"/><circle cx="58" cy="315" r="6" fill="#f0dc6a"/>
-<text x="76" y="320" font-size="15" font-weight="700" fill="#eafff8">JavaScript</text>
-<text x="330" y="320" text-anchor="end" font-size="14" font-weight="800" fill="#f0dc6a">8%</text>
+<rect x="364" y="272" width="36.4" height="10" rx="5" fill="#5d9be0"/>
+<rect x="364" y="272" width="36.4" height="4" rx="2" fill="#fff" fill-opacity=".18"/><circle cx="58" cy="315" r="6" fill="#f06a92"/>
+<text x="76" y="320" font-size="15" font-weight="700" fill="#eafff8">C++</text>
+<text x="330" y="320" text-anchor="end" font-size="14" font-weight="800" fill="#f06a92">9%</text>
 <rect x="364" y="310" width="400" height="10" rx="5" fill="#2b3b3d"/>
-<rect x="364" y="310" width="30.8" height="10" rx="5" fill="#f0dc6a"/>
-<rect x="364" y="310" width="30.8" height="4" rx="2" fill="#fff" fill-opacity=".18"/>
+<rect x="364" y="310" width="35.1" height="10" rx="5" fill="#f06a92"/>
+<rect x="364" y="310" width="35.1" height="4" rx="2" fill="#fff" fill-opacity=".18"/>
 </svg>

@@ -65,7 +65,7 @@
   <img src="./assets/languages.svg" width="100%" alt="Language stack across public repositories" />
 </p>
 
-<p align="center"><sub><!--stack-->Java · HTML · CSS · Python · C++ · JavaScript · TypeScript · Makefile<!--/stack--> — tools chosen for the work, not the trend</sub></p>
+<p align="center"><sub><!--stack-->Java · HTML · CSS · JavaScript · Python · C++ · TypeScript · Makefile<!--/stack--> — tools chosen for the work, not the trend</sub></p>
 
 <p align="center">──────── ◇ ────────</p>
 
