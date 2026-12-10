@@ -88,7 +88,7 @@
 <text x="446" y="532" class="mono" font-size="12" fill="#5f8f86" fill-opacity="1">Public repository</text>
 <rect x="446" y="566" width="50" height="20" rx="10" fill="#d9a441" fill-opacity=".14" stroke="#d9a441" stroke-opacity=".6"/>
 <text x="471.0" y="580" text-anchor="middle" class="mono" font-size="11" fill="#d9a441">Java</text>
-<text x="508" y="580" class="mono" font-size="11" fill="#9fcfc2"><tspan fill="#f0b74a">★</tspan> 0 · updated 22d ago</text>
+<text x="508" y="580" class="mono" font-size="11" fill="#9fcfc2"><tspan fill="#f0b74a">★</tspan> 0 · updated 23d ago</text>
 <circle cx="740" cy="550" r="26" fill="none" stroke="#2b3b3d" stroke-width="8"/><circle cx="740" cy="550" r="26" fill="none" stroke="#d9a441" stroke-width="8" stroke-dasharray="163.36 0.00" stroke-dashoffset="0.00" transform="rotate(-90 740 550)"/><text x="740" y="554" text-anchor="middle" class="mono" font-size="11" font-weight="700" fill="#eafff8">100%</text>
 </g>
 </svg>
